@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-src -g -fdiagnostics-color=always -o CMakeFiles\\sqlite3.dir\\_deps\\sqlite_amalgamation-src\\sqlite3.c.obj -c C:\\Users\\emygr\\CLionProjects\\school_management\\cmake-build-debug\\_deps\\sqlite_amalgamation-src\\sqlite3.c",
+  "file": "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-src/sqlite3.c",
+  "output": "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/CMakeFiles/sqlite3.dir/_deps/sqlite_amalgamation-src/sqlite3.c.obj"
+},
+{
+  "directory": "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-src -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\school_management.dir\\main.cpp.obj -c C:\\Users\\emygr\\CLionProjects\\school_management\\main.cpp",
+  "file": "C:/Users/emygr/CLionProjects/school_management/main.cpp",
+  "output": "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/CMakeFiles/school_management.dir/main.cpp.obj"
+}
+]

@@ -1,0 +1,4 @@
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/CMakeFiles/sqlite3.dir
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/CMakeFiles/school_management.dir
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/CMakeFiles/rebuild_cache.dir

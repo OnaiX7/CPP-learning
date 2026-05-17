@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/CMakeFiles/sqlite_amalgamation-populate"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/CMakeFiles/sqlite_amalgamation-populate.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/CMakeFiles/sqlite_amalgamation-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/sqlite_amalgamation-populate-prefix/src/sqlite_amalgamation-populate-stamp/sqlite_amalgamation-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sqlite_amalgamation-populate"
+		],
+		"name" : "sqlite_amalgamation-populate"
+	}
+}

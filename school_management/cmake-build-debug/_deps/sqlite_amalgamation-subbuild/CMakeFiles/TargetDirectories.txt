@@ -1,0 +1,3 @@
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/CMakeFiles/sqlite_amalgamation-populate.dir
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/emygr/CLionProjects/school_management/cmake-build-debug/_deps/sqlite_amalgamation-subbuild/CMakeFiles/rebuild_cache.dir
